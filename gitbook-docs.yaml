@@ -1,11 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-
 site:
   title: "[NOME DA LOJA] — Documentação"
   structure:
     - type: space
       key: store-docs
-      title: "Documentação da loja"
+      title: Documentação da loja
       path: docs
       default: true
       content:
